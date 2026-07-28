@@ -1,0 +1,98 @@
+/*
+ * AdShield EDU - YouTube Cosmetic Filter (CSS)
+ * 
+ * EDUCATIONAL PURPOSE ONLY
+ * Demonstrates how CSS cosmetic filtering hides ad elements
+ * from the YouTube mobile web interface.
+ *
+ * These selectors target YouTube's known ad container classes
+ * and element names to visually hide them from the page.
+ */
+
+/* === Video Player Ads === */
+.ytp-ad-module,
+.ytp-ad-overlay-container,
+.ytp-ad-overlay-slot,
+.ytp-ad-text-overlay,
+.ytp-ad-image-overlay,
+.ytp-ad-skip-button-container,
+.ytp-ad-preview-container,
+.ytp-ad-message-container,
+.ytp-ad-player-overlay,
+.ytp-ad-progress,
+.ytp-ad-progress-list,
+.video-ads {
+    display: none !important;
+    height: 0 !important;
+    max-height: 0 !important;
+    overflow: hidden !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+/* === Feed / Browse Ads === */
+ytd-ad-slot-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-sparkles-text-search-renderer,
+ytd-display-ad-renderer,
+ytd-statement-banner-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-banner-promo-renderer,
+ytd-video-masthead-ad-v3-renderer,
+ytd-primetime-promo-renderer,
+ytd-promoted-video-renderer,
+ytd-compact-promoted-video-renderer,
+ytd-action-companion-ad-renderer {
+    display: none !important;
+    height: 0 !important;
+    max-height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* === Mobile-Specific Ad Elements === */
+ytm-promoted-sparkles-web-renderer,
+ytm-companion-ad-renderer,
+ytm-promoted-sparkles-text-search-renderer,
+.ytm-ad-break-module,
+.ytm-promoted-sparkles-web-renderer {
+    display: none !important;
+    height: 0 !important;
+}
+
+/* === Header / Banner Ads === */
+#masthead-ad,
+#merch-shelf,
+#offer-module,
+#player-ads,
+#related-chip-cloud-promo,
+#premium-yva,
+.ytd-merch-shelf-renderer,
+.ytd-official-card-renderer {
+    display: none !important;
+    height: 0 !important;
+}
+
+/* === Overlay Prompts / Upsells === */
+ytd-popup-container[aria-label*="ad" i],
+tp-yt-paper-dialog:has(yt-upsell-dialog-renderer),
+ytd-enforcement-message-view-model,
+#dialog:has(.yt-upsell-dialog-renderer),
+.ytd-mealbar-promo-renderer {
+    display: none !important;
+}
+
+/* === Sidebar / Companion Ads === */
+#companion,
+#player-overlay\:2,
+.ytd-companion-slot-renderer,
+.ytp-suggested-action {
+    display: none !important;
+}
+
+/* === Clean up ad spacing === */
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+ytd-video-renderer:has(.ytd-promoted-sparkles-web-renderer) {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}

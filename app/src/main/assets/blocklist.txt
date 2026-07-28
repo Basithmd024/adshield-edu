@@ -1,0 +1,97 @@
+# AdShield EDU - Ad Domain Blocklist
+# Educational purposes only
+# Format: one domain per line
+
+# === YouTube / Google Ad Servers ===
+ads.youtube.com
+pagead2.googlesyndication.com
+googleadservices.com
+www.googleadservices.com
+ad.doubleclick.net
+doubleclick.net
+stats.g.doubleclick.net
+cm.g.doubleclick.net
+s0.2mdn.net
+s1.2mdn.net
+googleads.g.doubleclick.net
+googleads4.g.doubleclick.net
+adservice.google.com
+adservice.google.co.in
+adservice.google.co.uk
+adservice.google.com.au
+pagead-googlehosted.l.google.com
+tpc.googlesyndication.com
+video-ad-stats.googlesyndication.com
+www.google-analytics.com
+google-analytics.com
+ssl.google-analytics.com
+partner.googleadservices.com
+redirector.googlevideo.com
+yt3.ggpht.com
+
+# === Facebook / Meta ===
+pixel.facebook.com
+an.facebook.com
+ads.facebook.com
+www.facebook.com/tr
+
+# === General Ad Networks ===
+ad.turn.com
+ads.pubmatic.com
+ads.yahoo.com
+ads.twitter.com
+ads.linkedin.com
+advertising.com
+adnxs.com
+ib.adnxs.com
+cdn.adnxs.com
+adserver.adtechus.com
+ads.rubiconproject.com
+optimized-by.rubiconproject.com
+fastclick.net
+media.fastclick.net
+cdn.fastclick.net
+ssp.yahoo.com
+yieldmanager.com
+
+# === Tracking / Analytics ===
+analytics.google.com
+www.googletagmanager.com
+connect.facebook.net
+static.ads-twitter.com
+bat.bing.com
+scorecardresearch.com
+b.scorecardresearch.com
+sb.scorecardresearch.com
+pixel.quantserve.com
+edge.quantserve.com
+secure.quantserve.com
+tags.tiqcdn.com
+cdn.krxd.net
+beacon.krxd.net
+usermatch.krxd.net
+
+# === Mobile Ad SDKs ===
+sdk.iad-01.braze.com
+sdk.iad-03.braze.com
+data.flurry.com
+ads.mopub.com
+app.adjust.com
+app-measurement.com
+analytics.twitter.com
+api.branch.io
+api2.branch.io
+cdn.branch.io
+
+# === Popups / Overlays ===
+popads.net
+popcash.net
+propellerads.com
+adhealers.com
+revcontent.com
+mgid.com
+
+# === Malware / Suspicious ===
+malware-check.disconnect.me
+malwaredomains.lehigh.edu
+mirror1.malwaredomains.com
